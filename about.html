@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Simranpreet Kaur</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .about-page {
+            padding: 100px 0 50px;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+            min-height: 100vh;
+        }
+        
+        .about-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .about-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .about-header h1 {
+            font-size: 3.5rem;
+            color: #333;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .about-intro {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 50px;
+            font-family: 'Brush Script MT', cursive;
+            font-size: 1.3rem;
+            line-height: 1.8;
+            color: #333;
+        }
+        
+        .certifications-section {
+            margin-bottom: 60px;
+        }
+        
+        .certifications-section h2 {
+            font-size: 2.5rem;
+            color: #333;
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: 700;
+        }
+        
+        .cert-title {
+            font-size: 1.5rem;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        .cert-title a {
+            color: #555;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .cert-description {
+            font-family: 'Brush Script MT', cursive;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        
+        .cert-key-areas {
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        
+        .cert-box {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            margin-bottom: 25px;
+            font-family: 'Brush Script MT', cursive;
+            font-size: 1.2rem;
+            line-height: 1.7;
+        }
+        
+        .soft-skills-section {
+            margin-bottom: 60px;
+        }
+        
+        .soft-skills-section h2 {
+            font-size: 2.5rem;
+            color: #333;
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: 700;
+        }
+        
+        .skill-item {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .skill-item h3 {
+            font-size: 1.8rem;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .skill-item p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #555;
+            margin: 8px 0;
+            font-style: italic;
+        }
+        
+        .footer-text {
+            text-align: center;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            margin-top: 50px;
+            font-family: 'Brush Script MT', cursive;
+            font-size: 1.3rem;
+            color: #333;
+        }
+        
+        .social-icons {
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .social-icons a {
+            display: inline-block;
+            margin: 0 15px;
+            font-size: 2.5rem;
+            transition: transform 0.3s;
+        }
+        
+        .social-icons a:hover {
+            transform: scale(1.2);
+        }
+        
+        .social-icons .fa-instagram {
+            color: #E4405F;
+        }
+        
+        .social-icons .fa-twitter {
+            color: #1DA1F2;
+        }
+        
+        .social-icons .fa-facebook {
+            color: #1877F2;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Simranpreet Kaur</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+                <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="index.html#experience" class="nav-link">Experience</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Page Content -->
+    <section class="about-page">
+        <div class="about-container">
+            <div class="about-header">
+                <h1>ABOUT ME</h1>
+            </div>
+
+            <div class="about-intro">
+                Hi, I'm Simranpreet Kaur, an aspiring web developer currently deepening my expertise through a comprehensive frontend and backend development course. I'm passionate about creating dynamic and efficient web applications that provide outstanding user experiences. This course is equipping me with a strong foundation in both frontend technologies like HTML, CSS, and JavaScript, as well as backend skills in server-side programming and database management. I'm excited about applying these skills to real-world projects and am always eager to learn and grow in the ever-evolving field of web development. Feel free to explore my portfolio and connect with me if you'd like to discuss projects or opportunities!"
+            </div>
+
+            <!-- Certifications Section -->
+            <div class="certifications-section">
+                <h2>CERTIFICATIONS</h2>
+                
+                <div class="cert-title">
+                    Coursera Course in Prompt Engineering: <a href="https://drive.google.com/file/d/1CZWcCNSgzym1Z8FmxFMFG3hYj6r8fGZ0/view?usp=sharing" target="_blank">CERTIFICATE</a>
+                </div>
+                
+                <div class="cert-description">
+                    Completed a specialized course in Prompt Engineering on Coursera, gaining expertise in creating, refining, and optimizing prompts for large language models including effective prompt creation, task optimization, and ethical AI considerations.
+                </div>
+                
+                <div class="cert-title">
+                    Git and GitHub: <a href="https://drive.google.com/file/d/1hdmlJpMzfNnLV4W7PIHegOsaxfqTY3DR/view?usp=sharing" target="_blank">CERTIFICATE</a>
+                </div>
+                
+                <div class="cert-description">
+                    Mastered version control with Git and GitHub, learning repository management, branching strategies, pull requests, code collaboration, and best practices for team development workflows.
+                </div>
+                
+                <div class="cert-title">
+                    AWS (Amazon Web Services): <a href="https://drive.google.com/file/d/1QMKd2KX1Is6cYB36UOZGSt1yjF2s0Amw/view?usp=sharing" target="_blank">CERTIFICATE</a>
+                </div>
+                
+                <div class="cert-description">
+                    Acquired foundational knowledge in AWS cloud services including EC2, S3, Lambda, and cloud deployment strategies. Learned to build, deploy, and manage scalable applications in the cloud.
+                </div>
+            </div>
+
+            <!-- Soft Skills Section -->
+            <div class="soft-skills-section">
+                <h2>My Soft Skills</h2>
+                
+                <div class="skill-item">
+                    <h3>1. Problem-Solving</h3>
+                    <p><strong>Description:</strong> Ability to identify issues, analyze them, and come up with effective solutions.</p>
+                    <p><strong>Importance:</strong> Crucial for debugging code, designing algorithms, and addressing challenges in projects.</p>
+                </div>
+                
+                <div class="skill-item">
+                    <h3>2. Communication</h3>
+                    <p><strong>Description:</strong> Effective verbal and written communication skills to articulate ideas, explain technical concepts, and collaborate with team members.</p>
+                    <p><strong>Importance:</strong> Important for writing clear documentation, presenting projects, and interacting with clients or stakeholders.</p>
+                </div>
+                
+                <div class="skill-item">
+                    <h3>3. Teamwork and Collaboration</h3>
+                    <p><strong>Description:</strong> Working well with others, sharing responsibilities, and contributing to group projects.</p>
+                    <p><strong>Importance:</strong> Essential for group assignments, team-based projects, and working in development teams.</p>
+                </div>
+                
+                <div class="skill-item">
+                    <h3>4. Time Management</h3>
+                    <p><strong>Description:</strong> Ability to manage time efficiently, prioritize tasks, and meet deadlines.</p>
+                    <p><strong>Importance:</strong> Helps in balancing coursework, projects, and personal study time effectively.</p>
+                </div>
+                
+                <div class="skill-item">
+                    <h3>5. Adaptability and Flexibility</h3>
+                    <p><strong>Description:</strong> Being open to change and quickly adapting to new tools, technologies, or methodologies.</p>
+                    <p><strong>Importance:</strong> The tech field evolves rapidly, so being adaptable is crucial for staying current with industry trends.</p>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer-text">
+                © 2024 Simranpreet Kaur All rights reserved.
+                <div class="social-icons">
+                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

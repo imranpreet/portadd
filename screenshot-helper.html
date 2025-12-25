@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Screenshot Helper</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        h1 {
+            color: #2d3748;
+            text-align: center;
+        }
+        .website-card {
+            background: white;
+            padding: 30px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .website-card h2 {
+            color: #4a5568;
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: inline-block;
+            background: #2d3748;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 10px 10px 10px 0;
+            transition: all 0.3s;
+        }
+        .btn:hover {
+            background: #4a5568;
+            transform: translateY(-2px);
+        }
+        .instructions {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .filename {
+            background: #e2e8f0;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-family: monospace;
+            color: #2d3748;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>📸 Screenshot Helper for Portfolio</h1>
+    
+    <div class="instructions">
+        <h3>Instructions:</h3>
+        <ol>
+            <li>Click the "Open Website" button below</li>
+            <li>Take a screenshot of the page (use browser tools or PrtScn key)</li>
+            <li>Save the screenshot with the exact filename shown</li>
+            <li>Place it in the <code>images</code> folder</li>
+            <li>Repeat for the second website</li>
+        </ol>
+    </div>
+
+    <div class="website-card">
+        <h2>1. World Countries Data App</h2>
+        <p>Take a screenshot showing the country cards with flags</p>
+        <p>Save as: <span class="filename">countries-app.png</span></p>
+        <a href="https://my-coun.netlify.app/" target="_blank" class="btn">Open Website</a>
+        <p style="color: #718096; font-size: 14px; margin-top: 10px;">
+            💡 Tip: Capture the section with country flags for best visual
+        </p>
+    </div>
+
+    <div class="website-card">
+        <h2>2. Charity Clause - Social Welfare</h2>
+        <p>Take a screenshot showing the Get Involved or Donate section</p>
+        <p>Save as: <span class="filename">charity-app.png</span></p>
+        <a href="https://charityclause.netlify.app/" target="_blank" class="btn">Open Website</a>
+        <p style="color: #718096; font-size: 14px; margin-top: 10px;">
+            💡 Tip: Capture the hero section or the charity event images
+        </p>
+    </div>
+
+    <div class="instructions" style="background: #d4edda; border-color: #28a745;">
+        <h3>Quick Screenshot Methods:</h3>
+        <ul>
+            <li><strong>Firefox:</strong> F12 → Ctrl+Shift+P → "screenshot" → Full page screenshot</li>
+            <li><strong>Chrome:</strong> F12 → Ctrl+Shift+P → "Capture full size screenshot"</li>
+            <li><strong>Linux:</strong> Use Gnome Screenshot or Spectacle</li>
+            <li><strong>Print Screen:</strong> Press PrtScn key and crop as needed</li>
+        </ul>
+    </div>
+
+    <div style="text-align: center; margin-top: 30px; color: #718096;">
+        <p>After adding images, refresh your portfolio to see them!</p>
+        <p><code>/home/sama/Desktop/portfolio/images/</code></p>
+    </div>
+</body>
+</html>
